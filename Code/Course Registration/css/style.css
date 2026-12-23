@@ -1,0 +1,84 @@
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.sidebar {
+    width: 230px;
+    min-height: 100vh;
+    background: #1e293b;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px 20px;
+    border-left: 3px solid transparent;
+}
+
+.sidebar .nav-link:hover {
+    background: #334155;
+    color: #fff;
+}
+
+.sidebar .nav-link.active {
+    background: #334155;
+    color: #fff;
+    border-left: 3px solid #3b82f6;
+    font-weight: 600;
+}
+
+.topbar {
+    background: #fff;
+    padding: 14px 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.page-body {
+    padding: 24px;
+}
+
+.card-stat {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.card-stat .stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.table thead {
+    background: #1e293b;
+    color: #fff;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+
+.login-card {
+    max-width: 420px;
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+}
+
+@media print {
+    .sidebar, .topbar, .no-print, .btn { display: none !important; }
+    .content { width: 100% !important; }
+    .page-body { padding: 0 !important; }
+}
